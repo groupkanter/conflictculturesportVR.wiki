@@ -13,7 +13,8 @@ The controversy also covers to what extent can governments control political act
 
 Finally, the ways sport is often used nationalistically to promote a government is also part of the challenge here as Kanter is violating that dimension and expectation. Athletes are often expected to be patriotic towards their country as they represent their country in international games and tournaments. Thus, sports can act as a way to promote a country and its government. However, in the case of Kanter, this expectation is not being followed as he is against his own country and government, unlike other Turkish athletes such as Hedo Turkoglu, who claims to be a patriot,  promoting the Turkish government.  
 
-<iframe width="672" height="315" src="https://www.youtube.com/embed/A9gQqJsRegs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![https://cdn.cnn.com/cnnnext/dam/assets/190117161205-enes-kanter-newsroom-interview-010719-exlarge-169.jpg](https://youtu.be/A9gQqJsRegs.jpg)](https://youtu.be/A9gQqJsRegs)
+
 
 **What role does culture have in the controversy?**
 
