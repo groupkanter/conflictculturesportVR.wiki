@@ -1,7 +1,7 @@
 # Table of Contents
 * [Home](https://github.com/groupkanter/conflictculturesportVR/wiki)
 ### Sport and Culture
-* [The Controversy](https://github.com/groupkanter/conflictculturesportVR/wiki/Sport-and-Culture)
+* [The Controversy](https://github.com/groupkanter/conflictculturesportVR/wiki/The-Controversy)
 * [Role of Culture](https://github.com/groupkanter/conflictculturesportVR/wiki/Roles-of-Culture)
 * [Viewpoints](https://github.com/groupkanter/conflictculturesportVR/wiki/Viewpoints)
 ### Perspective Taking
