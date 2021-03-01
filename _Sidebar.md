@@ -3,6 +3,7 @@
 ### Sport and Culture
 * [The Controversy](https://github.com/groupkanter/conflictculturesportVR/wiki/Sport-and-Culture)
 * [Role of Culture](https://github.com/groupkanter/conflictculturesportVR/wiki/Roles-of-Culture)
+* [Viewpoints](https://github.com/groupkanter/conflictculturesportVR/wiki/Viewpoints)
 ### Perspective Taking
 * [Sides of the Controversy](https://github.com/groupkanter/conflictculturesportVR/wiki/Sides-of-the-Controversy)
 * [The Story's Perspective](https://github.com/groupkanter/conflictculturesportVR/wiki/The-Story's-Perspective)
