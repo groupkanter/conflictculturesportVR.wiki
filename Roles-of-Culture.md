@@ -1,5 +1,8 @@
 **What role does culture have in the controversy?**
 
+![](https://foreignpolicy.com/wp-content/uploads/2018/09/gettyimages-850796720.jpg?w=800&h=532&quality=90)
+https://foreignpolicy.com/wp-content/uploads/2018/09/gettyimages-850796720.jpg?w=800&h=532&quality=90
+
 Typically in a controversy where it involves culture, two or more opposing cultures with different beliefs argue or debate due to an unresolved issue. Cultural conflicts tend to intensify as issues become more related to politics; this potentially leads to conflict between a large group of people. Since Kanter has been exposed to American culture, playing in the NBA, he is accustomed to free speech and freedom of expression. In Turkey, it is implicitly forbidden for someone to express negative opinions about the government; thus, Kanter’s remarks about Erdogan caused Kanter to become stateless. He became an American without American citizenship, and his Turkish citizenship was also stripped from him. Kanter’s values thus began to differ from the values held by the Turkish government, and their beliefs also began to conflict.
 
 The fact that the Turkish government worked extremely hard to put a red notice for his arrest and to frame Kanter highlights the power that athletes have in the modern era. The NBA is now a global market, with fans from all over the world watching. Fans are interested in every action and statement of NBA players, including Kanter. This controversy shows that Kanter’s influence on people around the world has grown to a point where the Turkish government feels it could be threatening to their regime.
