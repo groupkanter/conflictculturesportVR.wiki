@@ -1,1 +1,1 @@
-a
+[Link to Group Charter](https://docs.google.com/document/d/1XxHZRDZGoBHpqQbc7XsTh4ym7WkmPxtan2lgZcDVN0Y/edit)
