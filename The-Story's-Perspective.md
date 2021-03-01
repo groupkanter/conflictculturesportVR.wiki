@@ -1,22 +1,11 @@
-**What perspective are the various sides emphasizing and de-emphasizing about the cultural issue that is initiating the controversy?**
+Kanter's perspective and views have stayed consistent: He emphasizes and points out the flaws and wrongdoings of the Turkish government and their leadership. He does this through his political activism, advocating for change in the way the government runs and it's leadership. Kanter heavily de-emphasizes and ignores people and teammates who think he should 'just keep his mouth shut, play basketball, make millions and be happy’.
 
-Enes Kanter: Kanter emphasizes the flaws and the wrongs of the Turkish government and their leadership. He emphasizes this through his political activism in order to advocate for change in the style of government and the whole leadership. Kanter de-emphasizes/ignores people and teammates who think he should ‘just keep [his] mouth shut, play [his] basketball, make [his] millions and be happy’
+President Erdogan and the Turkish government, on the other hand, emphasize very heavily Kanter’s participation and support of terrorism and the harm of Turkey. They emphasize this side of Kanter the most to the Turkish people, while at the same time de-emphasizing the content of Kanter’s remarks. Not only are his statements censored, but he also is censored out of NBA games that are broadcasted in Turkey.
 
-President Erdogan and the Turkish government: President Erdogan and the Turkish government emphasizes Kanter’s stance against the Turkish government in order to make the Turkish people believe he is an enemy of the state. Erdogan de-emphasizes the content of Kanter’s remarks, as Turkish citizens may be in support of Kanter if the content is emphasized. Kanter’s presence itself has also been de-emphasized: He is censored out of NBA games that are broadcasted in Turkey
+The NBA, looking at their official statements, seem to understand the struggle and perspective of Enes Kanter, supporting him and his ability to speak out about his beliefs.
 
-NBA: Going off of their official statements, they emphasize the struggle and perspective of Enes Kanter, supporting him and his ability to speak out about his beliefs
+The media, while reporting on this issue, tends not to directly support any sides, generally staying impartial and presenting facts about events that have occurred. 
 
-Media: The media doesn’t directly emphasize any sides, generally being impartial; 
+This wiki will do the same, trying to provide information from multiple different perspectives. Our project will still, however, aim to look through things from the side of Enes Kanter. His perspective as a NBA player, as a (active then former) Turkish citizen, as a son, and as a voice for others. His perspective is the most important and relevant to try to understand: He is the one the entire controversy surrounds, and it is his actions and actions taken against him that represent and constitute the story itself.
 
-**What perspective is highlighted or the focus?**
-This wiki will look through things from the side of Enes Kanter. His perspective as a NBA player, as a (active then former) Turkish citizen, as a son, and as a voice for others.
-
-**Why is it important for that perspective to be represented?**
-His perspective is the most important in terms of this issue: He is the one the entire controversy surrounds, and it is his actions and actions taken against him that represent and inform the story and information we want to share.
-
-**Who is the audience for this perspective?**
-Those on both sides of the conflict itself: Those who stand by Kanter and those who stand against Kanter
-People in democratic countries: This is a problem revolving around free speech and political activism, which are core to how a democracy functions. 
-Thus this perspective is relevant to those in and contributing to a democracy
-People 
-
+Through Kanter's perspective, we aim to create a story that can reach people on all sides. Those who support Kanter, those who think he's overstepping his bounds, those from the US and Turkey, and especially those who aren't aware of this controversy in the first place. 
