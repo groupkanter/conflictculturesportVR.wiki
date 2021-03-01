@@ -10,4 +10,8 @@
 
 *NBA Organization:* Since the NBA is aiming to increase its market across the globe, Adam Silver, the NBA’s commissioner, and the organization do not feel comfortable with the controversy. It may be a challenge for the NBA to host games or promote the league in Turkey and other authoritarian countries. 
 
-*Kanter’s Family:* Kanter’s father, who was arrested for charges that he was involved in a terrorist group, and the rest of his family members have not been in contact with Enes Kanter for years. Living in Turkey, they are in a dilemma between supporting their son or supporting their government for safety reasons. Kanter and his family have not made contact as they “fears the conversations will be tapped and they will be harmed” (https://en.wikipedia.org/wiki/Enes_Kanter#Politics_and_activism) 
+*Kanter’s Family:* Kanter’s father, who was arrested for charges that he was involved in a terrorist group, and the rest of his family members have not been in contact with Enes Kanter for years. Living in Turkey, they are in a dilemma between supporting their son or supporting their government for safety reasons. Kanter and his family have not made contact as they “fears the conversations will be tapped and they will be harmed”
+
+Sources:
+https://en.wikipedia.org/wiki/Enes_Kanter#Politics_and_activism
+https://www.sportscasting.com/enes-kanter-shunned-by-nba-players-for-opposing-the-hitler-of-our-century/
