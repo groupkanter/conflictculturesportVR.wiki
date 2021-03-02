@@ -1,4 +1,4 @@
-# **Different Viewpoints of the Issue**
+# **Different Viewpoints on the Issue**
 
 **People of the United States:** Most people from the United States are in support of Kanter, who is exercising freedom of speech. The Turkish government is known as an autocratic government and living in a democratic country, many people share the same views with Kanter regarding the situation in Turkey. 
 
