@@ -1,5 +1,5 @@
 
-**What is the sport controversy that your project is focusing upon?**
+**Stateless**
 
 Enes Kanter, a current NBA player, was receiving death threats and was put up for arrest by the Turkish government for his comments against the Turkish President, Erdogan. Kanter, who is in support of Gulen, an exiled Turkish who has conflicting political views with Erdogan, has had his NBA career affected by this controversy between him and the Turkish government.
 
