@@ -27,3 +27,4 @@ This resulted in Turkey revoking Kanter’s passport in 2017, then exiling him f
 Sources: https://miro.medium.com/max/2800/1*xarG01w6LdcKTiWXq_Zzfg.png
 https://foreignpolicy.com/wp-content/uploads/2018/09/gettyimages-850796720.jpg?w=800&h=532&quality=90
 https://www.theplayerstribune.com/articles/enes-kanter-turkey-passport 
+https://www.bbc.com/news/world-europe-13746679
