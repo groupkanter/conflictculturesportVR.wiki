@@ -7,7 +7,8 @@ The fact that the Turkish government worked extremely hard to put a red notice f
 
 Turkish fans, especially, are most interested in Kanter’s performance and actions because Kanter is of Turkish origin. Because Kanter is loved by many Turkish people, this makes Kanter a threat to the Turkish government since Kanter’s remarks could cause other Turkish people who admire Kanter to absorb similar beliefs and values.
 
-**The Social-Political Culture**
+## **The Social-Political Culture**
+
 Social-political culture in Turkey is vastly different from America’s culture. In America, residents all have granted rights to freely express their thoughts whether it is for or against a specific issue.
 
 Turkey’s government is authoritarian, and people are not publicly allowed to express criticisms or opposing ideas against the government nor the president. Doing so anyway can result in(for many journalists) years in prison with no recourse
