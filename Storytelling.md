@@ -9,7 +9,7 @@ The purpose of the VR experience is to allow the audience to engage in the story
 
 The details within the storyline are what make the experience interesting. Enes being tracked down in Indonesia, being exiled from his native country, being put on potential arrest when he makes it to the NBA finals: the uncommon yet compelling pieces of the story are what make this an interesting story to tell.  
 
-Basketball is our common interest. In the case of Junho, he was the point guard at his high school. Dhruv and Minwoo also pay close attention to sports in general, and basketball and the NBA are their favorite sports. 
+Basketball is our common interest. In the case of Junho, he was the point guard at his high school. Dhruv and Minwoo also pay close attention to sports in general, and basketball is one of their favorite sports. 
 
 Sources:
 Introducing XR - Prof. Stephan Caspar
