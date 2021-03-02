@@ -5,8 +5,6 @@ President Erdogan and the Turkish government, on the other hand, emphasize very 
 ![](https://clutchpoints.com/wp-content/uploads/2018/09/Enes-Kanter-on-Turkish-president_s-upcoming-New-York-visit.jpg)
 https://clutchpoints.com/wp-content/uploads/2018/09/Enes-Kanter-on-Turkish-president_s-upcoming-New-York-visit.jpg
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Very Sad!<br>This is how Turkish basketball Websites in Turkey censor me now during <a href="https://twitter.com/celtics?ref_src=twsrc%5Etfw">@celtics</a> games. <br>I feel bad for <a href="https://twitter.com/NBA?ref_src=twsrc%5Etfw">@NBA</a> fans in Turkey.<br>They can’t watch basketball properly because of dictatorship. <a href="https://t.co/zRJWyVHkhy">pic.twitter.com/zRJWyVHkhy</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1216769014480982016?ref_src=twsrc%5Etfw">January 13, 2020</a></blockquote> 
-
 The NBA, looking at their official statements, seems to understand the struggle and perspective of Enes Kanter, supporting him and his ability to speak out about his beliefs.
 
 The media, while reporting on this issue, tends not to directly support any sides, generally staying impartial and presenting facts about events that have occurred. 
