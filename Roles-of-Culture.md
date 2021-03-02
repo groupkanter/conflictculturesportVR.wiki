@@ -13,6 +13,10 @@ Social-political culture in Turkey is vastly different from America’s culture.
 
 Turkey’s government is authoritarian, and people are not publicly allowed to express criticisms or opposing ideas against the government nor the president. Doing so anyway can result in(for many journalists) years in prison with no recourse.
 
+The following is a link about information on Erdogan and the Turkish government. 
+
+[Erdogan and the Turkish government](https://www.bbc.com/news/world-europe-13746679)
+
 ![](https://miro.medium.com/max/2800/1*xarG01w6LdcKTiWXq_Zzfg.png)
 https://miro.medium.com/max/2800/1*xarG01w6LdcKTiWXq_Zzfg.png
 
