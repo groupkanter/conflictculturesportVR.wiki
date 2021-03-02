@@ -6,7 +6,8 @@ https://www.nytimes.com/2019/01/16/sports/basketball/knicks-enes-kanter-turkey-a
 
 This wiki introduces and explains the controversy surrounding Enes Kanter and the Turkish government. The wiki is separated into multiple sections, each covering a different aspect relating to the controversy. 
 
-In this project, we imagine an immersive experience that 
+In this project, we imagine an immersive experience that allows the audience to engage in the story of Enes Kanter on a personal level. After looking at our wiki page, we want people to develop their own perspectives based on the information provided. 
+
 
 
 
