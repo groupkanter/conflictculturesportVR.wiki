@@ -2,6 +2,8 @@
 
 **People of the United States:** Most people from the United States are in support of Kanter, who is exercising freedom of speech. The Turkish government is known as an autocratic government and living in a democratic country, many people share the same views with Kanter regarding the situation in Turkey. 
 
+![](https://idsb.tmgrup.com.tr/ly/uploads/images/2020/11/10/71276.jpg)
+https://idsb.tmgrup.com.tr/ly/uploads/images/2020/11/10/71276.jpg
 [CNN Opinion on Biden, Kanter, and Erdogan](https://edition.cnn.com/2021/03/01/opinions/turkey-erdogan-biden-counterterrorism-cotler-kanter/index.html)
 
 **People of Turkey (including other Turkish NBA players)**: Most people of Turkey seem to be in support of Erdogan regarding the controversy, but there is no way to confirm whether the support is true or in order to avoid themselves also becoming an enemy of Erdogan. An example is another Turkish NBA player, Hedo Turkoglu, who is in support of President Erdogan. He publicly criticized Kanter for his remarks and they sat on opposite sides regarding the controversy. 
@@ -32,3 +34,4 @@ https://en.wikipedia.org/wiki/Enes_Kanter#Politics_and_activism
 https://www.sportscasting.com/enes-kanter-shunned-by-nba-players-for-opposing-the-hitler-of-our-century/
 https://edition.cnn.com/2021/03/01/opinions/turkey-erdogan-biden-counterterrorism-cotler-kanter/index.html
 https://www.haaretz.com/middle-east-news/turkey/.premium-turkish-nba-star-who-fights-erdogan-keeps-the-fbi-on-speed-dial-1.8966427
+https://idsb.tmgrup.com.tr/ly/uploads/images/2020/11/10/71276.jpg
