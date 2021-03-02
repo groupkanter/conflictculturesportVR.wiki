@@ -21,6 +21,8 @@
 
 *The media (United States):* Generally the articles written about this issue are impartial, not openly advocating for one side or the other. They present the facts of what has happened and explain the situation, but almost never do the authors of the articles make personal comments on the situation.
 
+[Article from Vox.com about the controversy](https://www.vox.com/world/2019/11/13/20941804/enes-kanter-nba-turkey-erdogan)
+
 *Enes Kanter’s Father:* There isn’t a lot of reliable information about this perspective, but we do know that Kanter’s father wrote a letter of apology: ‘“With a feeling of shame I apologize to our president and the Turkish people for having such a son," the letter said (via Reuters).’ There was known pressure put on him by the Turkish government(he lost his job and was detained by authorities for an extended period of time), so the true perspective of his family remains unknown. Being disowned, however, has played a part in Kanter's story.
 
 Sources:
