@@ -14,13 +14,14 @@ The controversy also covers to what extent can governments control political act
 The images below are some of the tweets that Kanter made against the Turkish government.
 
 ![](https://pbs.twimg.com/media/DxEL4mQXQAA1aSb.jpg)
-https://pbs.twimg.com/media/DxEL4mQXQAA1aSb.jpg
 
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">The only thing I terrorize is the rim 😂 <a href="https://t.co/T9mk3bkzKR">pic.twitter.com/T9mk3bkzKR</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1085565362844897280?ref_src=twsrc%5Etfw">January 16, 2019</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Turkish Government can NOT present any single piece of evidence of my wrongdoing. 🤷‍♂️<br><br>I don’t even have a parking ticket in the US 😂 (True)<br><br>I have always been a law-abiding resident. 😇 <a href="https://t.co/DxLgvFcTST">https://t.co/DxLgvFcTST</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1085537671483658246?ref_src=twsrc%5Etfw">January 16, 2019</a></blockquote> 
 
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Turkish Government can NOT present any single piece of evidence of my wrongdoing. 🤷‍♂️<br><br>I don’t even have a parking ticket in the US 😂 (True)<br><br>I have always been a law-abiding resident. 😇 <a href="https://t.co/DxLgvFcTST">https://t.co/DxLgvFcTST</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1085537671483658246?ref_src=twsrc%5Etfw">January 16, 2019</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">The only thing I terrorize is the rim 😂 <a href="https://t.co/T9mk3bkzKR">pic.twitter.com/T9mk3bkzKR</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1085565362844897280?ref_src=twsrc%5Etfw">January 16, 2019</a></blockquote>
 
 
 Finally, the ways sport is often used nationalistically to promote a government is also part of the challenge here as Kanter is violating that dimension and expectation. Athletes are often expected to be patriotic towards their country as they represent their country in international games and tournaments. Thus, sports can act as a way to promote a country and its government. However, in the case of Kanter, this expectation is not being followed as he is against his own country and government, unlike other Turkish athletes such as Hedo Turkoglu, who claims to be a patriot,  promoting the Turkish government.   
@@ -29,6 +30,8 @@ Sources:
 https://www.vox.com/2019/5/15/18624628/enes-kanter-turkey-erdogan-nba-playoffs-trailblazers
 https://www.vox.com/world/2019/11/13/20941804/enes-kanter-nba-turkey-erdogan 
 https://www.espn.com/nba/story/_/id/26197466/portland-trail-blazers-enes-kanter-former-nba-player-hedo-turkoglu-trade-barbs-turkey-e60-interviews
+https://pbs.twimg.com/media/DxEL4mQXQAA1aSb.jpg
+https://www.12up.com/posts/6272680-enes-kanter-fires-off-defiant-tweet-after-turkish-government-calls-for-extradition
 
 
 
