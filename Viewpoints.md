@@ -10,6 +10,7 @@
 https://cdnuploads.aa.com.tr/uploads/Contents/2021/01/15/thumbs_b_c_c30a57702619b6e7ceb6d4d9ac7d44c5.jpg?v=110726
 
 [Article on Turk protests against Enes Kanter and the Wall Street Journal](https://www.aa.com.tr/en/americas/turks-protest-against-wall-street-journal-over-article/2110604)
+
 [Video on Turkish NBA players and Kanter](https://youtu.be/A9gQqJsRegs)
 
 **Fans of the NBA:** The NBA, unlike the NFL, is a global brand with an exponential value. Most of the fans worldwide side with Enes Kanter; in their minds, he was simply exercising his right to speak out publicly. 
