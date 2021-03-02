@@ -3,21 +3,18 @@
 **People of the United States:** Most people from the United States are in support of Kanter, who is exercising freedom of speech. The Turkish government is known as an autocratic government and living in a democratic country, many people share the same views with Kanter regarding the situation in Turkey. The United States Congress also recently issued a statement to Erdogan about the human rights issue in Turkey. 
 
 
-<img src="https://pbs.twimg.com/media/EvbNxLvU4AE9Arb.jpg" width="100" height="100">
-https://pbs.twimg.com/media/EvbNxLvU4AE9Arb.jpg
+<img src="https://pbs.twimg.com/media/EvbNxLvU4AE9Arb.jpg" width="500" height="700">
 
 
-![](https://idsb.tmgrup.com.tr/ly/uploads/images/2020/11/10/71276.jpg)
-https://idsb.tmgrup.com.tr/ly/uploads/images/2020/11/10/71276.jpg
+<img src="https://idsb.tmgrup.com.tr/ly/uploads/images/2020/11/10/71276.jpg" width="700" height="500">
+
 [CNN Opinion on Biden, Kanter, and Erdogan](https://edition.cnn.com/2021/03/01/opinions/turkey-erdogan-biden-counterterrorism-cotler-kanter/index.html)
 
 **People of Turkey (including other Turkish NBA players)**: Most people of Turkey seem to be in support of Erdogan regarding the controversy, but there is no way to confirm whether the support is true or in order to avoid themselves also becoming an enemy of Erdogan. An example is another Turkish NBA player, Hedo Turkoglu, who is in support of President Erdogan. He publicly criticized Kanter for his remarks and they sat on opposite sides regarding the controversy. Many Turkish people are sending death threats to Enes Kanter for his criticism. 
 
-![](https://pbs.twimg.com/media/EeMGT-FX0AI7Bge.jpg)
-https://pbs.twimg.com/media/EeMGT-FX0AI7Bge.jpg
+<img src="https://pbs.twimg.com/media/EeMGT-FX0AI7Bge.jpg" width="400" height="600">
 
-![](https://cdnuploads.aa.com.tr/uploads/Contents/2021/01/15/thumbs_b_c_c30a57702619b6e7ceb6d4d9ac7d44c5.jpg?v=110726)
-https://cdnuploads.aa.com.tr/uploads/Contents/2021/01/15/thumbs_b_c_c30a57702619b6e7ceb6d4d9ac7d44c5.jpg?v=110726
+<img src="https://cdnuploads.aa.com.tr/uploads/Contents/2021/01/15/thumbs_b_c_c30a57702619b6e7ceb6d4d9ac7d44c5.jpg?v=110726" width="600" height="400">
 
 [Article on Turk protests against Enes Kanter and the Wall Street Journal](https://www.aa.com.tr/en/americas/turks-protest-against-wall-street-journal-over-article/2110604)
 
@@ -25,8 +22,7 @@ https://cdnuploads.aa.com.tr/uploads/Contents/2021/01/15/thumbs_b_c_c30a57702619
 
 **Fans of the NBA:** The NBA, unlike the NFL, is a global brand with an exponential value. Most of the fans worldwide side with Enes Kanter; in their minds, he was simply exercising his right to speak out publicly. 
 
-![](https://www.si.com/.image/t_share/MTY4MjU5NTAxNjE5OTQ3Mzkz/thunder-fans-2jpg.jpg)
-https://www.si.com/.image/t_share/MTY4MjU5NTAxNjE5OTQ3Mzkz/thunder-fans-2jpg.jpg
+<img src="https://www.si.com/.image/t_share/MTY4MjU5NTAxNjE5OTQ3Mzkz/thunder-fans-2jpg.jpg" width="600" height="400">
 
 **Kanter’s Teammates:** Some of Kanter’s teammate's side with Enes Kanter. Certain players like Damian Lillard and C.J. McCollum, who have established stars in the league, spoke out publicly about the unfair treatment that Kanter was receiving from his native country. Others don't understand why Kanter is creating such a large controversy. Some coaches and teammates said, ‘Are you crazy? You’re an NBA player. Make your millions, keep your mouth shut and just live a happy life.’
 
@@ -46,6 +42,7 @@ https://www.sportscasting.com/enes-kanter-shunned-by-nba-players-for-opposing-th
 https://edition.cnn.com/2021/03/01/opinions/turkey-erdogan-biden-counterterrorism-cotler-kanter/index.html
 https://www.haaretz.com/middle-east-news/turkey/.premium-turkish-nba-star-who-fights-erdogan-keeps-the-fbi-on-speed-dial-1.8966427
 https://idsb.tmgrup.com.tr/ly/uploads/images/2020/11/10/71276.jpg
+https://cdnuploads.aa.com.tr/uploads/Contents/2021/01/15/thumbs_b_c_c30a57702619b6e7ceb6d4d9ac7d44c5.jpg?v=110726
 https://www.si.com/.image/t_share/MTY4MjU5NTAxNjE5OTQ3Mzkz/thunder-fans-2jpg.jpg
 https://pbs.twimg.com/media/EvbNxLvU4AE9Arb.jpg
 https://pbs.twimg.com/media/EeMGT-FX0AI7Bge.jpg
