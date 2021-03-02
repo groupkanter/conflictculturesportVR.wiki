@@ -8,8 +8,20 @@ https://news.abs-cbn.com/sports/10/22/19/nbas-enes-kanter-slams-turkey-leader-er
 
 In specific, while in Indonesia in 2019, the Turkish government tried to have him arrested. Additionally, Kanter's father was charged as a terrorist and detained for a week after Turkey requested Interpol put a red notice for his arrest. Kanter’s passport was then canceled by the Turkish Government, and he was then accused as being a terrorist; charged Turkish citizens who don’t return to Turkey have their citizenship revoked, and so Kanter was left *stateless*.
 
-NBA players have a lot of influence on younger generations, through social media or other means. The controversy covers how much sports players, and other influential individuals, can use their status to express their opinions and be a voice. The Turkish government, knowing this influence that Kanter can bring on people, is framing Kanter, as they view him as a big threat to their government. 
+NBA players have a lot of influence on younger generations, through social media (twitter) or other means. The controversy covers how much sports players, and other influential individuals, can use their status to express their opinions and be a voice. The Turkish government, knowing this influence that Kanter can bring on people, is framing Kanter, as they view him as a big threat to their government. 
 The controversy also covers to what extent can governments control political activism and free speech. Many governments around the world, other than Turkey, have authoritarian governments that attempt to control what their citizens can and cannot say. 
+
+The images below are some of the tweets that Kanter made against the Turkish government.
+
+![](https://pbs.twimg.com/media/DxEL4mQXQAA1aSb.jpg)
+https://pbs.twimg.com/media/DxEL4mQXQAA1aSb.jpg
+
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">The only thing I terrorize is the rim 😂 <a href="https://t.co/T9mk3bkzKR">pic.twitter.com/T9mk3bkzKR</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1085565362844897280?ref_src=twsrc%5Etfw">January 16, 2019</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Turkish Government can NOT present any single piece of evidence of my wrongdoing. 🤷‍♂️<br><br>I don’t even have a parking ticket in the US 😂 (True)<br><br>I have always been a law-abiding resident. 😇 <a href="https://t.co/DxLgvFcTST">https://t.co/DxLgvFcTST</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1085537671483658246?ref_src=twsrc%5Etfw">January 16, 2019</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
 
 Finally, the ways sport is often used nationalistically to promote a government is also part of the challenge here as Kanter is violating that dimension and expectation. Athletes are often expected to be patriotic towards their country as they represent their country in international games and tournaments. Thus, sports can act as a way to promote a country and its government. However, in the case of Kanter, this expectation is not being followed as he is against his own country and government, unlike other Turkish athletes such as Hedo Turkoglu, who claims to be a patriot,  promoting the Turkish government.   
 
