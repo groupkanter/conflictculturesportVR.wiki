@@ -1,1 +1,4 @@
 Our project focuses on the controversy surrounding Enes Kanter and the Turkish government. Enes Kanter, a Turkish NBA player, has publicly criticized the Turkish government for its authoritarian style of government. Kanter’s career was affected by this controversy between him and the Turkish government. By sharing this Wiki and through our VR experience, we hope you gain a better understanding of both sides of the issue and ultimately can develop your own thoughts about the controversy.
+
+![](https://manpower.com.vn/blog/2019/08/how-to-create-an-elevator-pitch)
+https://manpower.com.vn/blog/2019/08/how-to-create-an-elevator-pitch
