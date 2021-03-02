@@ -3,6 +3,8 @@
 
 Enes Kanter, a current NBA player, was receiving death threats and was put up for arrest by the Turkish government for his comments against the Turkish President, Erdogan. Kanter, who is in support of Gulen, an exiled Turkish who has conflicting political views with Erdogan, has had his NBA career affected by this controversy between him and the Turkish government.
 
+[Link to podcast from ESPN, explaining the controversy](https://podcasts.apple.com/us/podcast/enes-kanter-enemy-of-the-state/id1482680261?i=1000488764759)
+
 ![](https://sa.kapamilya.com/absnews/abscbnnews/media/2019/sports/10/22/20191022-nba.jpg)
 https://news.abs-cbn.com/sports/10/22/19/nbas-enes-kanter-slams-turkey-leader-erdogan-operation-against-kurds
 
