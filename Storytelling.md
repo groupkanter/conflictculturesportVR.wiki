@@ -3,7 +3,7 @@
 ![](https://c.files.bbci.co.uk/425F/production/_105619961_vrheadset.gif)
 https://c.files.bbci.co.uk/425F/production/_105619961_vrheadset.gif
 
-*For our VR/XR experience, we plan to create an experience where we see through Enes Kanter’s eyes, as he prepares for a potential finals match up against the Toronto Raptors, his agent calls him, telling him that he could potentially get arrested when he crosses the border to Canada.*
+*For our VR/XR experience, we plan to create an experience where we see through Enes Kanter’s eyes, as he prepares for a potential finals match up against the Toronto Raptors. His agent calls him, telling him that he could potentially get arrested when he crosses the border to Canada. Through flashbacks, we see parts of Kanter's basketball journey up to that moment, building our investment in his journey and struggles. We then return to the conflict in the present, and follow Kanter's match against the Golden State Warriors. The stress and worry weigh him down, eventually contributing to his team suffering a critical loss. *
 
 The purpose of the VR experience is to allow the audience to engage in the story on a personal level. Simply reading written information on a piece of paper is informative, but by viewing the issue at hand using virtual reality technology, people will be able to view the images and get a better “feel” on the issue, eliciting more emotion and empathy. We want the audience to learn detailed stories of both sides, and after looking at our wiki page, we want people to develop their own perspectives based on the information provided. 
 
