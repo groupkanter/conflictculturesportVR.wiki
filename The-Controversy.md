@@ -13,10 +13,10 @@ In specific, while in Indonesia in 2019, the Turkish government tried to have hi
 NBA players have a lot of influence on younger generations, through social media (twitter) or other means. The controversy covers how much sports players, and other influential individuals, can use their status to express their opinions and be a voice. The Turkish government, knowing this influence that Kanter can bring on people, is framing Kanter, as they view him as a big threat to their government. 
 The controversy also covers to what extent can governments control political activism and free speech. Many governments around the world, other than Turkey, have authoritarian governments that attempt to control what their citizens can and cannot say. 
 
-The images below are some of the tweets that Kanter made against the Turkish government. Kanter mentions and cites an article that discusses how Erdogan and the Turkish government share similarities to Hitler and the Nazis, which shows how much Kanter despises the Turkish government. 
+The images below are some of the tweets that Kanter made against the Turkish government. Kanter mentions and cites an article that discusses how Erdogan and the Turkish government share similarities to Hitler and the Nazis, which shows how much Kanter despises the Turkish government and would like to see change. 
 ![](https://pbs.twimg.com/media/DxEL4mQXQAA1aSb.jpg)
 
-
+![](https://pbs.twimg.com/profile_banners/302111485/1614032986/1500x500)
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Turkish Government can NOT present any single piece of evidence of my wrongdoing. 🤷‍♂️<br><br>I don’t even have a parking ticket in the US 😂 (True)<br><br>I have always been a law-abiding resident. 😇 <a href="https://t.co/DxLgvFcTST">https://t.co/DxLgvFcTST</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1085537671483658246?ref_src=twsrc%5Etfw">January 16, 2019</a></blockquote> 
 
