@@ -24,7 +24,11 @@ The images below are some of the tweets that Kanter made against the Turkish gov
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">The only thing I terrorize is the rim 😂 <a href="https://t.co/T9mk3bkzKR">pic.twitter.com/T9mk3bkzKR</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1085565362844897280?ref_src=twsrc%5Etfw">January 16, 2019</a></blockquote>
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Unbelievable!<br><br>Turkey’s president <a href="https://twitter.com/RTErdogan?ref_src=twsrc%5Etfw">@RTErdogan</a> says all he wants is same powers as Hitler.<a href="https://t.co/IPXx99PBIj">https://t.co/IPXx99PBIj</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1329533110208356352?ref_src=twsrc%5Etfw">November 19, 2020</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Unbelievable!<br><br>Turkey’s president <a href="https://twitter.com/RTErdogan?ref_src=twsrc%5Etfw">@RTErdogan</a> says all he wants is same powers as Hitler.<a href="https://t.co/IPXx99PBIj">https://t.co/IPXx99PBIj</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1329533110208356352?ref_src=twsrc%5Etfw">November 19, 2020</a></blockquote>
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr"><a href="https://twitter.com/hashtag/Turkey?src=hash&amp;ref_src=twsrc%5Etfw">#Turkey</a> needs to use the spirit of Newroz to drive a democratic rebirth in the country, writes NBA star <a href="https://twitter.com/EnesKanter?ref_src=twsrc%5Etfw">@EnesKanter</a>.<a href="https://t.co/5OkjIO3rcp">https://t.co/5OkjIO3rcp</a></p>&mdash; Al Arabiya English (@AlArabiya_Eng) <a href="https://twitter.com/AlArabiya_Eng/status/1374405315152601096?ref_src=twsrc%5Etfw">March 23, 2021</a></blockquote>
+
+Kanter is also actively retweeting posts relating to the Turkish government and about the changes he would like to see, as shown above.  
 
 
 The following is a link to an interview of Enes Kanter on Erdogan and the current Turkish regime. 
