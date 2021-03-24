@@ -13,8 +13,7 @@ In specific, while in Indonesia in 2019, the Turkish government tried to have hi
 NBA players have a lot of influence on younger generations, through social media (twitter) or other means. The controversy covers how much sports players, and other influential individuals, can use their status to express their opinions and be a voice. The Turkish government, knowing this influence that Kanter can bring on people, is framing Kanter, as they view him as a big threat to their government. 
 The controversy also covers to what extent can governments control political activism and free speech. Many governments around the world, other than Turkey, have authoritarian governments that attempt to control what their citizens can and cannot say. 
 
-The images below are some of the tweets that Kanter made against the Turkish government.
-
+The images below are some of the tweets that Kanter made against the Turkish government. Kanter mentions and cites an article that discusses how Erdogan and the Turkish government share similarities to Hitler and the Nazis, which shows how much Kanter despises the Turkish government. 
 ![](https://pbs.twimg.com/media/DxEL4mQXQAA1aSb.jpg)
 
 
@@ -24,6 +23,8 @@ The images below are some of the tweets that Kanter made against the Turkish gov
 
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">The only thing I terrorize is the rim 😂 <a href="https://t.co/T9mk3bkzKR">pic.twitter.com/T9mk3bkzKR</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1085565362844897280?ref_src=twsrc%5Etfw">January 16, 2019</a></blockquote>
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Unbelievable!<br><br>Turkey’s president <a href="https://twitter.com/RTErdogan?ref_src=twsrc%5Etfw">@RTErdogan</a> says all he wants is same powers as Hitler.<a href="https://t.co/IPXx99PBIj">https://t.co/IPXx99PBIj</a></p>&mdash; Enes Kanter (@EnesKanter) <a href="https://twitter.com/EnesKanter/status/1329533110208356352?ref_src=twsrc%5Etfw">November 19, 2020</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 The following is a link to an interview of Enes Kanter on Erdogan and the current Turkish regime. 
