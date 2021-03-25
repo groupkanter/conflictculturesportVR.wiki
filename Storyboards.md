@@ -17,3 +17,7 @@ For our second story, we plan to create an experience where we see through the p
 Sources: https://www.vrizm.com/storytelling-now-powered-by-vr/
 https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/BC2Z4YDS55CGDJB5HX4STSJQRA.jpg
 https://cdn.theathletic.com/app/uploads/2019/04/15200823/USATSI_12534394-1024x791.jpg
+https://www.youtube.com/watch?v=u_YJ3uMnlKs&ab_channel=TheRealDaytime 
+https://www.npr.org/sections/thetwo-way/2018/02/19/587097707/laura-ingraham-told-lebron-james-to-shutup-and-dribble-he-went-to-the-hoop
+Shut Up and Dribble, Showtime documentary
+
