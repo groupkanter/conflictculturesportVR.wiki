@@ -1,1 +1,13 @@
-a
+Below are the 2 storyboards that we have created for our VR experience.
+
+![](https://www.vrizm.com/wp-content/uploads/2018/05/vr-story.png)
+
+[Storyboard 1](https://docs.google.com/document/d/1jEmlkQXNBwxup9PeSH4ZKrXdV39u5nPbPn1sRVJzXro/edit?usp=sharing)
+
+For our first story, we plan to create an experience where we see through Enes Kanter’s eyes, as he prepares for a potential finals matchup against the Toronto Raptors. We see parts of Kanter's basketball journey up to that moment, building our investment in his journey and struggles. We then return to the conflict in the present and follow Kanter's match against the Golden State Warriors. His motivation and drive before the match are high, but his agent calls him, telling him that he could potentially get arrested when he crosses the border to Canada. Through changes of perspective to Erdogan, we help the user understand the controversy from different perspectives. The story ends in Kanter's perspective, as the stress and worries weigh Kanter down, eventually contributing to his team suffering a critical loss.
+
+[Storyboard 2](https://docs.google.com/document/d/1gxVSbDIk4bX8e7OvCRoWXy6nOqtYK8txB78cgE2fFKk/edit?usp=sharing)
+
+For our second story, we plan to create an experience where we see through the perspective of a non-NBA fan, as he/she hears about the controversy with Enes Kanter. The user goes through the process of learning about the controversy and finding connections to Lebron James' "shut up and dribble" controversy. The experience ends with the main character buying tickets to a game. Before the game, the main character gets a notification on his phone about a tweet from Enes Kanter that includes the hashtag #morethananathlete. Based on how the user feels about the issue and interacts with the experience, we have three different endings that could result. 
+
+Sources: https://www.vrizm.com/storytelling-now-powered-by-vr/
