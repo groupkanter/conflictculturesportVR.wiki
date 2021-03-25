@@ -10,6 +10,6 @@
 * [The Story's Perspective](https://github.com/groupkanter/conflictculturesportVR/wiki/The-Story's-Perspective)
 ### Storytelling
 * [Storytelling](https://github.com/groupkanter/conflictculturesportVR/wiki/Storytelling)
-* [Storyboards] (https://github.com/groupkanter/conflictculturesportVR/wiki/Storyboards)
+* [Storyboards](https://github.com/groupkanter/conflictculturesportVR/wiki/Storyboards)
 ### Collaboration
 * [Group Charter](https://github.com/groupkanter/conflictculturesportVR/wiki/Group-Charter)
