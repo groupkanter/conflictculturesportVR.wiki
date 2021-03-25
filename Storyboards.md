@@ -14,6 +14,13 @@ For our second story, we plan to create an experience where we see through the p
 
 ![](https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/BC2Z4YDS55CGDJB5HX4STSJQRA.jpg)
 
+**Competitive Audit**
+
+Our team is leaning towards storyboard 2. Because storyboard 2 is designed from a non-NBA fan's perspective, we find that it may be more relatable for the general audience, who we presume to be a student at Carnegie Mellon. We want to assume that our user does not have any prior knowledge of the controversy or the NBA. Also, storyboard 2 makes connections with other sports controversies, which allows them to understand Kanter's decision in greater depth. We would also like to allow the user to have an opinion on the issue and interact with the experience to decide on the final scene of our experience, which storyboard 2 provides. One aspect that storyboard 2 lacks, however, is the detailed explanation of Kanter's conflict, which is heavily addressed in Storyboard 1.  
+
+As for storyboard 1, the story contains great detail of Kanter's conflict and lets the user experience Kanter's full journey as a basketball player and a political activist. The story also shows Erdogan and the Turkish government's perspective, so the conflict is well developed. However, our group is gearing towards storyboard 2 because storyboard 1, although rich in detail, is not necessarily geared towards a specific audience and does not match the purpose of our project and storyboard 2. Our initial goal for this project and our experience was to inform the user of Enes Kanter's controversy through multiple perspectives and allow them to form an opinion on the topic. We believe that storyboard 2 fits our project's purpose better, as we provide a broader perspective and make use of interactive elements. 
+
+
 Sources: https://www.vrizm.com/storytelling-now-powered-by-vr/
 https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/BC2Z4YDS55CGDJB5HX4STSJQRA.jpg
 https://cdn.theathletic.com/app/uploads/2019/04/15200823/USATSI_12534394-1024x791.jpg
