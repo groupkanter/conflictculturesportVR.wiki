@@ -1,1 +1,2 @@
-`<iframe width="100%" height="640" style="width: 100%; height: 640px; border: none; max-width: 100%;" frameborder="0" allowfullscreen allow="xr-spatial-tracking; gyroscope; accelerometer" scrolling="no" src="https://kuula.co/share/collection/7YnWB?fs=1&vr=0&zoom=1&sd=1&autorotate=1.5&thumbs=1&info=1&logo=1"></iframe>`
+[![Prototype(https://i.imgur.com/F0aCWJb.png)]((https://kuula.co/share/collection/7YnWB?fs=1&vr=0&zoom=1&sd=1&thumbs=1&info=1&logo=1 "Prototype")
+
