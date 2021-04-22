@@ -12,6 +12,7 @@
 * [Storytelling](https://github.com/groupkanter/conflictculturesportVR/wiki/Storytelling)
 * [Storyboards](https://github.com/groupkanter/conflictculturesportVR/wiki/Storyboards)
 ### Our VR Experience
+* [Wireframe](https://github.com/groupkanter/conflictculturesportVR/wiki/Wireframe)
 * [Prototype](https://github.com/groupkanter/conflictculturesportVR/wiki/Prototype)
 * [Trailer](https://github.com/groupkanter/conflictculturesportVR/wiki/Trailer)
 ### Collaboration
