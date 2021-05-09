@@ -18,5 +18,6 @@
 * [Trailer](https://github.com/groupkanter/conflictculturesportVR/wiki/Trailer)
 ### Collaboration
 * [Group Charter](https://github.com/groupkanter/conflictculturesportVR/wiki/Group-Charter)
+* [Team Biographies](https://github.com/groupkanter/conflictculturesportVR/wiki/Team-Biographies)
 ### Personal Experience
 * [Experience Statement](https://github.com/groupkanter/conflictculturesportVR/wiki/The-Experience)
