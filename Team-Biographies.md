@@ -1,1 +1,10 @@
-Stuff
+### Team Biographies
+
+Junho Park
+As a member of our team, I was actively engaged in all meetings and tried to organize meetings on a weekly basis. During meetings, I tried to organize our agenda and ensure that all members knew what needs to be completed by the next meeting. I tried to complete all individual work for the staging post with effort. An example of my work in the final product would be the first three scenes of both the wireframe and the prototype. Additionally, I was in charge of creating the trailer, which was also a part of our final product…….WRITE MORE BASED ON FUTURE WORK (To be added) 
+
+Dhruv Nambiar
+While working on this experience, I’ve consistently communicated and engaged with my team members to complete our deliverables. My contributions helped create most deliverables since our group did a good job splitting work then reintegrating it later. One specific area where my contributions shine through is the fleshing out of the last three 3D scenes in the prototype. The equirectangular drawings very clearly convey the perspective of a player of our experience. Moreover, I put a lot of effort into further exploring and refining the phone scene, pushing for it to be representative of the experience as a whole. I decided to add the tweets on the wall as the initial focus of the scene, providing a better contrast with the gutting phone call afterward. This also helped the scene more clearly convey its message: That there’s a cost to speaking out.
+
+Minwoo Kim 
+As a crucial part of the team, my major contribution lies within creating storylines and images for the storyboard, wireframe, and prototypes. Specifically, when designing our main storyline and images, I contributed by providing a general outline of what information should be included and highlighted in the storyboard and creating storylines with the help of my two teammates that emphasize the central issue of the conflict. Similarly, when creating our trailer, I researched the sources like the news reporter’s voice, sound effects, and fitting information/images, which allowed our trailer to be intriguing to our audience. Finally, during the presentation, I actively engaged in conversations with the audience, addressing their questions and explaining our project in detail to both the instructors, Jaehee, and fellow students. 
