@@ -2,7 +2,9 @@
 
 Quantitative Results(Before vs After):
 
-[Insert Graphs]
+![](https://imgur.com/oSJoawv)
+
+![](https://imgur.com/DVkgR0L)
 
 Were there any particular scenes that stood out to you? Why?
 - “I liked the phone call scene because it helped build up the tension for the user” 
