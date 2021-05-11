@@ -10,6 +10,7 @@ This wiki introduces and explains the controversy surrounding Enes Kanter and th
 
 In this project, we imagine an immersive experience that allows the audience to engage in the story of Enes Kanter on a personal level. After looking at our wiki page, we want people to develop their own perspectives based on the information provided. 
 
+## Trailer
 [Trailer for our project](https://www.youtube.com/watch?v=2R0DHaJjqyI&ab_channel=%EB%B0%95%EC%A4%80%ED%98%B8)
 
 
