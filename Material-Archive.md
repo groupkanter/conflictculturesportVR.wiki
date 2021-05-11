@@ -2,11 +2,19 @@ Throughout the different staging posts, our group was able to develop the differ
 
 ## Staging Post 1
 
+This is the team charter from staging post 1
+
+[https://docs.google.com/document/d/1QEX9ZxJO2Eca_OlvIyDcJQDCGDnroCjCuU7JAow87Ew/edit?usp=sharing](https://docs.google.com/document/d/1QEX9ZxJO2Eca_OlvIyDcJQDCGDnroCjCuU7JAow87Ew/edit?usp=sharing)
+
 ## Staging Post 2
 
 This is the feedback document for staging post 2
 
 [https://docs.google.com/document/d/1zipi_wSRZWhMKcDUpw5w7sX240WXFZ0Eb2Y1r_Nh7Qk/edit](https://docs.google.com/document/d/1zipi_wSRZWhMKcDUpw5w7sX240WXFZ0Eb2Y1r_Nh7Qk/edit)
+
+This is the updated team charter for staging post 2
+
+[https://docs.google.com/document/d/1bxZW6qZ3enFGHpCCvGI5CfIo83c9F8vPaj2L3PUvIGk/edit?usp=sharing](https://docs.google.com/document/d/1bxZW6qZ3enFGHpCCvGI5CfIo83c9F8vPaj2L3PUvIGk/edit?usp=sharing)
 
 ## Staging Post 3
 
@@ -22,6 +30,10 @@ This is the feedback document for staging post 3
 
 [https://docs.google.com/document/d/1uVtaHTk168NfN3GCHh7m_Qz2ql1z1KB4mj3Jmwydx1c/edit](https://docs.google.com/document/d/1uVtaHTk168NfN3GCHh7m_Qz2ql1z1KB4mj3Jmwydx1c/edit)
 
+This is the updated team charter for staging post 3
+
+[https://docs.google.com/document/d/1GoL4BC-U1vPnrcb4TJyYCIxV-FJdXYSJ0Za3Ury7eiA/edit?usp=sharing](https://docs.google.com/document/d/1GoL4BC-U1vPnrcb4TJyYCIxV-FJdXYSJ0Za3Ury7eiA/edit?usp=sharing)
+
 ## Staging Post 4
 
 This is the wireframe for staging post 4. It is more developed, includes text to accompany each scene, and includes the additional scenes added to our story. 
@@ -35,3 +47,7 @@ This is the prototype for staging post 4. We added additional scenes based on th
 This is the feedback document for staging post 4
 
 [https://docs.google.com/document/d/1I47qHMKdc2FtHEmUDKlhDCP4oYC_NM4ZfDpYCFEdF_g/edit?usp=sharing](https://docs.google.com/document/d/1I47qHMKdc2FtHEmUDKlhDCP4oYC_NM4ZfDpYCFEdF_g/edit?usp=sharing)
+
+This is the updated team charter for staging post 4
+
+[https://docs.google.com/document/d/1GoL4BC-U1vPnrcb4TJyYCIxV-FJdXYSJ0Za3Ury7eiA/edit?usp=sharing](https://docs.google.com/document/d/1GoL4BC-U1vPnrcb4TJyYCIxV-FJdXYSJ0Za3Ury7eiA/edit?usp=sharing)
