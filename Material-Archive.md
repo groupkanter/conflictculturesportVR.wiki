@@ -6,6 +6,9 @@ This is the team charter from staging post 1
 
 [https://docs.google.com/document/d/1QEX9ZxJO2Eca_OlvIyDcJQDCGDnroCjCuU7JAow87Ew/edit?usp=sharing](https://docs.google.com/document/d/1QEX9ZxJO2Eca_OlvIyDcJQDCGDnroCjCuU7JAow87Ew/edit?usp=sharing)
 
+This is our initial outline of the project from the Staging Post 1
+[https://docs.google.com/document/d/1tmt-n3ZDgBB6J-fbmGX74TotRsPvW_b0VnDgsZYWH7g/edit?usp=sharing]
+(https://docs.google.com/document/d/1tmt-n3ZDgBB6J-fbmGX74TotRsPvW_b0VnDgsZYWH7g/edit?usp=sharing)
 ## Staging Post 2
 
 This is the feedback document for staging post 2
